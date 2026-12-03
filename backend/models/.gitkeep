@@ -1,0 +1,2 @@
+# MediSync Models Directory
+# Mongoose models: User, Patient, Doctor, Specialization, Availability, Appointment, Payment, Feedback, Notification, Waitlist
